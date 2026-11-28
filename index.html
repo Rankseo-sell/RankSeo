@@ -4,1531 +4,817 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Rank SEO | Premium SEO & Link Building Services</title>
+<title>Rank SEO | Premium SEO Services</title>
 
-<meta name="description" content="Rank SEO provides premium PBN backlinks, mix backlinks, guest posting and professional SEO link building services.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
-:root{
-    --black:#050505;
-    --black2:#0d0d0d;
-    --white:#f7f7f7;
-    --yellow:#f5c400;
-    --yellow2:#ffd83d;
-    --gray:#bdbdbd;
-    --card:rgba(255,255,255,.055);
-    --line:rgba(245,196,0,.22);
+:root {
+  --black: #080808;
+  --dark: #111111;
+  --card: #171717;
+  --gold: #d6ad55;
+  --gold-light: #f5d98b;
+  --white: #ffffff;
+  --muted: #b5b5b5;
 }
 
-*{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
-html{
-    scroll-behavior:smooth;
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
 }
 
-body{
-    font-family:Arial,Helvetica,sans-serif;
-    background:var(--black);
-    color:var(--white);
-    line-height:1.65;
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
-/* BACKGROUND IMAGE
-   Upload your image with the exact name:
-   background.jpg
-*/
-body:before{
-    content:"";
-    position:fixed;
-    inset:0;
-    z-index:-2;
-
-    background:
-        linear-gradient(
-            rgba(0,0,0,.82),
-            rgba(0,0,0,.93)
-        ),
-        url("background.jpg") center/cover no-repeat;
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
 }
 
-body:after{
-    content:"";
-    position:fixed;
-    inset:0;
-    z-index:-1;
-    pointer-events:none;
+/* NAVBAR */
 
-    background:
-        radial-gradient(
-            circle at 15% 20%,
-            rgba(245,196,0,.12),
-            transparent 28%
-        ),
-        radial-gradient(
-            circle at 85% 75%,
-            rgba(245,196,0,.08),
-            transparent 30%
-        );
-
-    animation:glow 8s ease-in-out infinite alternate;
+header {
+  background: rgba(8,8,8,.96);
+  border-bottom: 1px solid #40341f;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(15px);
 }
 
-@keyframes glow{
-    from{
-        opacity:.45;
-    }
-    to{
-        opacity:1;
-    }
+.nav {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
 
-a{
-    text-decoration:none;
-    color:inherit;
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  color: var(--gold);
+  letter-spacing: 1px;
 }
 
-.container{
-    width:min(1140px,92%);
-    margin:auto;
+nav {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
 }
 
-/* HEADER */
-
-header{
-    position:sticky;
-    top:0;
-    z-index:100;
-
-    background:rgba(5,5,5,.93);
-    backdrop-filter:blur(14px);
-
-    border-bottom:1px solid var(--line);
+nav a {
+  font-size: 14px;
+  color: #eeeeee;
+  transition: .3s;
 }
 
-.nav{
-    min-height:72px;
-
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-
-    gap:20px;
-}
-
-.logo{
-    font-size:28px;
-    font-weight:900;
-    white-space:nowrap;
-}
-
-.logo span{
-    color:var(--yellow);
-}
-
-nav{
-    display:flex;
-    gap:4px;
-    flex-wrap:wrap;
-    justify-content:center;
-}
-
-nav a{
-    padding:9px 12px;
-    border-radius:7px;
-
-    color:#ddd;
-    font-size:14px;
-    font-weight:700;
-
-    transition:.25s;
-}
-
-nav a:hover{
-    background:var(--yellow);
-    color:#111;
-}
-
-.btn{
-    display:inline-block;
-
-    padding:12px 20px;
-
-    border-radius:8px;
-
-    background:var(--yellow);
-    color:#111;
-
-    border:1px solid var(--yellow);
-
-    font-weight:900;
-
-    transition:.25s;
-}
-
-.btn:hover{
-    background:var(--yellow2);
-    transform:translateY(-2px);
-}
-
-.btn.dark{
-    background:transparent;
-    color:var(--yellow);
+nav a:hover {
+  color: var(--gold);
 }
 
 /* HERO */
 
-.hero{
-    min-height:82vh;
-
-    display:flex;
-    align-items:center;
-
-    padding:90px 0;
+.hero {
+  padding: 100px 0;
+  background:
+    radial-gradient(ellipse at 80% 30%,#48371955,transparent 50%),
+    linear-gradient(120deg,#080808,#15120d);
 }
 
-.hero-grid{
-    display:grid;
-    grid-template-columns:1.25fr .75fr;
-
-    gap:45px;
-
-    align-items:center;
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 55px;
+  align-items: center;
 }
 
-.badge{
-    display:inline-block;
-
-    color:var(--yellow);
-
-    border:1px solid rgba(245,196,0,.45);
-
-    border-radius:999px;
-
-    padding:7px 13px;
-
-    font-size:12px;
-    font-weight:900;
-
-    letter-spacing:.5px;
-
-    margin-bottom:18px;
+.tag {
+  display: inline-block;
+  color: var(--gold-light);
+  border: 1px solid #9b793c;
+  background: #d6ad5512;
+  padding: 8px 17px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 22px;
 }
 
-h1{
-    font-size:clamp(43px,6vw,76px);
-
-    line-height:1.02;
-
-    margin-bottom:20px;
+.hero h1 {
+  font-size: clamp(42px,6vw,72px);
+  line-height: 1.12;
+  font-weight: 900;
+  margin-bottom: 25px;
 }
 
-h1 span,
-h2 span,
-h3 span{
-    color:var(--yellow);
+.hero h1 span {
+  color: var(--gold);
 }
 
-.lead{
-    max-width:720px;
-
-    color:#d0d0d0;
-
-    font-size:19px;
+.hero p {
+  color: var(--muted);
+  font-size: 16px;
+  max-width: 550px;
+  margin-bottom: 30px;
 }
 
-.actions{
-    display:flex;
-
-    gap:12px;
-
-    flex-wrap:wrap;
-
-    margin-top:28px;
+.hero-img {
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid #98733a;
+  box-shadow: 0 15px 60px #d6ad5520;
 }
 
-.hero-box,
-.card,
-.price,
-.contact-box{
+/* BUTTONS */
 
-    background:var(--card);
-
-    border:1px solid rgba(255,255,255,.10);
-
-    border-radius:18px;
-
-    padding:26px;
-
-    backdrop-filter:blur(12px);
-
-    box-shadow:0 18px 60px rgba(0,0,0,.28);
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
-.hero-box{
-    border-color:rgba(245,196,0,.30);
+.btn {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 7px;
+  background: linear-gradient(110deg,#b68b39,#f3d68b);
+  color: #100d07;
+  font-weight: 800;
+  transition: .3s;
 }
 
-.hero-box h3{
-    color:var(--yellow);
-
-    font-size:22px;
-
-    margin-bottom:16px;
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px #d6ad5550;
 }
 
-.check{
-    display:flex;
-
-    gap:11px;
-
-    margin:11px 0;
-
-    color:#ddd;
-}
-
-.check b{
-    color:var(--yellow);
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
 }
 
 /* SECTIONS */
 
-section{
-    padding:82px 0;
+section {
+  padding: 85px 0;
 }
 
-.section-head{
-    max-width:760px;
-
-    margin:0 auto 42px;
-
-    text-align:center;
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
 }
 
-.section-head h2{
-    font-size:40px;
-
-    line-height:1.15;
-
-    margin-bottom:12px;
+.section-title h2 {
+  font-size: clamp(30px,4vw,44px);
+  font-weight: 900;
+  margin-bottom: 10px;
 }
 
-.section-head p{
-    color:var(--gray);
+.section-title h2 span {
+  color: var(--gold);
 }
 
-.grid3{
-    display:grid;
-
-    grid-template-columns:repeat(3,1fr);
-
-    gap:20px;
+.section-title p {
+  color: var(--muted);
 }
 
-.grid2{
-    display:grid;
+/* CARDS */
 
-    grid-template-columns:repeat(2,1fr);
-
-    gap:20px;
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
 }
 
-.card{
-    transition:.25s;
+.card {
+  background: linear-gradient(145deg,#1c1a16,#111111);
+  border: 1px solid #493a21;
+  padding: 30px;
+  border-radius: 13px;
+  transition: .3s;
 }
 
-.card:hover,
-.price:hover{
-
-    transform:translateY(-5px);
-
-    border-color:rgba(245,196,0,.42);
+.card:hover {
+  transform: translateY(-7px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 35px #d6ad5519;
 }
 
-.icon{
-    font-size:30px;
-
-    margin-bottom:8px;
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: var(--gold-light);
 }
 
-.card h3,
-.price h3{
-
-    font-size:21px;
-
-    margin-bottom:10px;
+.card p {
+  font-size: 14px;
+  color: var(--muted);
 }
 
-.card p,
-.price p,
-.price li{
+.card-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
 
-    color:#c5c5c5;
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.about-box {
+  padding: 35px;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid #493a21;
+}
+
+.about-box h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.about-box p,
+.about-box li {
+  color: var(--muted);
+}
+
+.about-box ul {
+  list-style: none;
+}
+
+.about-box li {
+  padding: 7px 0;
+}
+
+.about-box li::before {
+  content: "✦ ";
+  color: var(--gold);
 }
 
 /* PROCESS */
 
-.process-number{
-
-    color:var(--yellow);
-
-    font-size:13px;
-
-    font-weight:900;
-
-    letter-spacing:1px;
-
-    margin-bottom:8px;
+.process {
+  background: #11100e;
 }
 
 /* PRICING */
 
-.price{
-    position:relative;
+.price-card {
+  background: linear-gradient(145deg,#1c1a16,#101010);
+  border: 1px solid #584426;
+  border-radius: 15px;
+  padding: 32px;
+  transition: .3s;
 }
 
-.price.popular{
-
-    border-color:var(--yellow);
-
-    box-shadow:
-        0 0 35px rgba(245,196,0,.10);
+.price-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-6px);
 }
 
-.tag{
-
-    position:absolute;
-
-    top:18px;
-    right:18px;
-
-    background:var(--yellow);
-
-    color:#111;
-
-    padding:5px 9px;
-
-    border-radius:999px;
-
-    font-size:10px;
-
-    font-weight:900;
+.price-card.featured {
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 35px #d6ad5520;
 }
 
-.amount{
-
-    font-size:42px;
-
-    font-weight:900;
-
-    margin:8px 0 18px;
+.price {
+  font-size: 42px;
+  font-weight: 900;
+  color: var(--gold);
+  margin: 18px 0;
 }
 
-.amount small{
-
-    font-size:13px;
-
-    color:#999;
+.price small {
+  font-size: 13px;
+  color: var(--muted);
 }
 
-.price ul{
-
-    padding-left:20px;
-
-    margin-bottom:22px;
+.price-card ul {
+  list-style: none;
+  margin: 22px 0;
 }
 
-.price li{
-
-    margin:8px 0;
+.price-card li {
+  color: var(--muted);
+  padding: 7px 0;
+  font-size: 14px;
 }
 
-/* CTA */
+.price-card li::before {
+  content: "✓ ";
+  color: var(--gold);
+  font-weight: bold;
+}
 
-.cta{
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(245,196,0,.15),
-            rgba(255,255,255,.035)
-        );
-
-    border-top:1px solid var(--line);
-
-    border-bottom:1px solid var(--line);
+.popular {
+  display: inline-block;
+  background: var(--gold);
+  color: #111;
+  border-radius: 30px;
+  padding: 5px 13px;
+  font-size: 11px;
+  font-weight: 900;
+  margin-bottom: 15px;
 }
 
 /* CONTACT */
 
-.contact-grid{
-
-    display:grid;
-
-    grid-template-columns:1fr 1fr;
-
-    gap:20px;
+.contact {
+  background:
+    radial-gradient(ellipse at center bottom,#3b2b12,transparent 65%),
+    #0a0907;
 }
 
-.contact-box h3{
-
-    color:var(--yellow);
-
-    margin-bottom:16px;
-
-    font-size:22px;
+.contact-card {
+  text-align: center;
+  background: #171510;
+  border: 1px solid #70532b;
+  border-radius: 15px;
+  padding: 35px;
 }
 
-.contact-item{
-
-    padding:15px 0;
-
-    border-bottom:1px solid rgba(255,255,255,.08);
-}
-
-.contact-item:last-child{
-
-    border-bottom:0;
-}
-
-.contact-item strong{
-
-    display:block;
-
-    margin-bottom:3px;
-}
-
-.contact-item a{
-
-    color:var(--yellow);
-
-    font-weight:800;
+.contact-card p {
+  color: var(--muted);
+  margin: 12px 0;
 }
 
 /* FOOTER */
 
-footer{
-
-    padding:32px 0;
-
-    border-top:1px solid rgba(255,255,255,.10);
-
-    color:#999;
-}
-
-.footer-row{
-
-    display:flex;
-
-    justify-content:space-between;
-
-    gap:20px;
-
-    flex-wrap:wrap;
-}
-
-/* WHATSAPP */
-
-.float-wa{
-
-    position:fixed;
-
-    right:20px;
-
-    bottom:20px;
-
-    z-index:80;
-
-    background:#25d366;
-
-    color:#fff;
-
-    padding:12px 16px;
-
-    border-radius:999px;
-
-    font-weight:900;
-
-    box-shadow:0 8px 30px rgba(0,0,0,.4);
+footer {
+  background: #050505;
+  border-top: 1px solid #493a21;
+  text-align: center;
+  padding: 30px 0;
+  color: #999;
+  font-size: 13px;
 }
 
 /* MOBILE */
 
-@media(max-width:900px){
+@media(max-width:850px) {
+  .hero-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
 
-    .nav{
+  .cards {
+    grid-template-columns: repeat(2,1fr);
+  }
 
-        flex-direction:column;
+  .nav {
+    flex-direction: column;
+    padding: 17px 0;
+  }
 
-        padding:14px 0;
-    }
-
-    .hero-grid,
-    .grid3,
-    .grid2,
-    .contact-grid{
-
-        grid-template-columns:1fr;
-    }
-
-    .hero{
-
-        padding:70px 0;
-    }
-
-    .nav>.btn{
-
-        display:none;
-    }
+  nav {
+    justify-content: center;
+    gap: 15px;
+  }
 }
 
-@media(max-width:600px){
+@media(max-width:550px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
 
-    nav a{
+  .hero {
+    padding: 65px 0;
+  }
 
-        font-size:12px;
+  .hero h1 {
+    font-size: 43px;
+  }
 
-        padding:7px 8px;
-    }
-
-    section{
-
-        padding:62px 0;
-    }
-
-    h1{
-
-        font-size:45px;
-    }
-
-    .section-head h2{
-
-        font-size:32px;
-    }
-
-    .float-wa{
-
-        right:12px;
-
-        bottom:12px;
-    }
+  section {
+    padding: 60px 0;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- ================= HEADER ================= -->
+<!-- NAVBAR -->
 
 <header>
-
 <div class="container nav">
 
-<a class="logo" href="#home">
-Rank <span>SEO</span>
-</a>
+<a href="#home" class="logo">RANK SEO.</a>
 
 <nav>
-
 <a href="#home">Home</a>
-
 <a href="#about">About</a>
-
 <a href="#services">Services</a>
-
 <a href="#pricing">Pricing</a>
-
 <a href="#packages">Packages</a>
-
 <a href="#contact">Contact</a>
-
 </nav>
 
-<a class="btn" href="#contact">
-Get Started
-</a>
-
 </div>
-
 </header>
 
-
-<main>
-
-<!-- ================= HERO ================= -->
+<!-- HERO -->
 
 <section class="hero" id="home">
-
 <div class="container hero-grid">
 
 <div>
-
-<span class="badge">
-PREMIUM SEO & LINK BUILDING
-</span>
+<span class="tag">PREMIUM SEO SERVICES</span>
 
 <h1>
-Build Authority<br>
+Grow Your Website
 <span>Rank Higher</span>
 </h1>
 
-<p class="lead">
-
-Rank SEO provides professional backlink,
-guest posting, PBN and mix link building
-services to help websites build authority
-and improve online visibility.
-
+<p>
+Rank SEO provides professional backlink, guest posting,
+PBN and mix link building services to help websites
+build authority and improve online visibility.
 </p>
 
-<div class="actions">
-
-<a class="btn" href="#packages">
-View Packages
-</a>
-
-<a class="btn dark" href="#contact">
-Contact Us
-</a>
-
+<div class="buttons">
+<a href="#pricing" class="btn">View Packages</a>
+<a href="#contact" class="btn btn-outline">Contact Us</a>
+</div>
 </div>
 
-</div>
-
-
-<div class="hero-box">
-
-<h3>
-Why Choose Rank SEO?
-</h3>
-
-<div class="check">
-<b>✓</b>
-<span>Quality-focused link building</span>
-</div>
-
-<div class="check">
-<b>✓</b>
-<span>Guest Post & PBN services</span>
-</div>
-
-<div class="check">
-<b>✓</b>
-<span>Mix backlink campaigns</span>
-</div>
-
-<div class="check">
-<b>✓</b>
-<span>Detailed work reports</span>
-</div>
-
-<div class="check">
-<b>✓</b>
-<span>Professional support</span>
-</div>
+<img class="hero-img"
+src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000"
+alt="SEO Analytics">
 
 </div>
-
-</div>
-
 </section>
 
-
-<!-- ================= ABOUT ================= -->
-
-<section id="about">
-
-<div class="container">
-
-<div class="section-head">
-
-<h2>
-About <span>Rank SEO</span>
-</h2>
-
-<p>
-Professional SEO link building focused on authority,
-quality and clear reporting.
-</p>
-
-</div>
-
-
-<div class="grid2">
-
-<div class="card">
-
-<div class="icon">🚀</div>
-
-<h3>
-Who We Are
-</h3>
-
-<p>
-
-Rank SEO is a digital marketing and
-link-building service specializing in
-PBN backlinks, guest posts, mix backlinks
-and other SEO link-building solutions.
-
-</p>
-
-<br>
-
-<p>
-
-We work with website owners, agencies
-and businesses that need organized
-backlink campaigns and professional delivery.
-
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="icon">🎯</div>
-
-<h3>
-Our Focus
-</h3>
-
-<div class="check">
-<b>01</b>
-<span>Quality-focused backlinks</span>
-</div>
-
-<div class="check">
-<b>02</b>
-<span>Relevant contextual opportunities</span>
-</div>
-
-<div class="check">
-<b>03</b>
-<span>Clear communication</span>
-</div>
-
-<div class="check">
-<b>04</b>
-<span>Detailed completed-work reports</span>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================= SERVICES ================= -->
-
-<section id="services">
-
-<div class="container">
-
-<div class="section-head">
-
-<h2>
-Our <span>Services</span>
-</h2>
-
-<p>
-Choose the link-building service that
-fits your SEO campaign.
-</p>
-
-</div>
-
-
-<div class="grid3">
-
-
-<div class="card">
-
-<div class="icon">🔗</div>
-
-<h3>
-PBN Backlinks
-</h3>
-
-<p>
-High-authority PBN backlink campaigns
-with organized delivery and reporting.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="icon">✍️</div>
-
-<h3>
-Guest Posting
-</h3>
-
-<p>
-Contextual guest post links placed
-through publishing opportunities.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="icon">📈</div>
-
-<h3>
-Mix Backlinks
-</h3>
-
-<p>
-Profile, Web 2.0, directory, article,
-wiki and social link combinations.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="icon">👤</div>
-
-<h3>
-Profile Backlinks
-</h3>
-
-<p>
-Profile link building for broader
-backlink diversification.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="icon">🌐</div>
-
-<h3>
-Web 2.0 Links
-</h3>
-
-<p>
-Web 2.0 properties and supporting
-links for diversified campaigns.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="icon">📄</div>
-
-<h3>
-Article Submission
-</h3>
-
-<p>
-Article-based backlink opportunities
-included in selected packages.
-</p>
-
-</div>
-
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================= PROCESS ================= -->
+<!-- WHY CHOOSE US -->
 
 <section>
-
 <div class="container">
 
-<div class="section-head">
-
-<h2>
-How <span>It Works</span>
-</h2>
-
-<p>
-A simple process from order to final report.
-</p>
-
+<div class="section-title">
+<h2>Why Choose <span>Rank SEO?</span></h2>
+<p>Professional link building services for your website.</p>
 </div>
 
-
-<div class="grid3">
-
+<div class="cards">
 
 <div class="card">
-
-<div class="process-number">
-STEP 01
+<div class="card-icon">✦</div>
+<h3>Quality Focused</h3>
+<p>Quality-focused link building services.</p>
 </div>
-
-<h3>
-Choose a Package
-</h3>
-
-<p>
-Select a package or contact us
-for a custom campaign.
-</p>
-
-</div>
-
 
 <div class="card">
-
-<div class="process-number">
-STEP 02
+<div class="card-icon">✍️</div>
+<h3>Guest Posting</h3>
+<p>Guest Post and PBN services.</p>
 </div>
-
-<h3>
-Send Your Details
-</h3>
-
-<p>
-Send your website URL and
-campaign requirements.
-</p>
-
-</div>
-
 
 <div class="card">
-
-<div class="process-number">
-STEP 03
+<div class="card-icon">🔗</div>
+<h3>Mix Backlinks</h3>
+<p>Mix backlink campaigns.</p>
 </div>
 
-<h3>
-Receive Report
-</h3>
-
-<p>
-After completion, receive the
-backlink work report.
-</p>
-
+<div class="card">
+<div class="card-icon">📊</div>
+<h3>Work Reports</h3>
+<p>Detailed completed-work reports.</p>
 </div>
 
-
+<div class="card">
+<div class="card-icon">🤝</div>
+<h3>Professional Support</h3>
+<p>Friendly customer support.</p>
 </div>
 
 </div>
-
+</div>
 </section>
 
+<!-- ABOUT -->
 
-<!-- ================= PRICING ================= -->
+<section id="about">
+<div class="container">
+
+<div class="section-title">
+<h2>About <span>Rank SEO</span></h2>
+<p>Professional SEO link building solutions.</p>
+</div>
+
+<div class="about-grid">
+
+<div class="about-box">
+<h3>Who We Are</h3>
+<p>
+Rank SEO is a digital marketing and link-building
+service specializing in PBN backlinks, guest posts,
+mix backlinks and other SEO link-building solutions.
+</p>
+<br>
+<p>
+We work with website owners, agencies and businesses
+that need organized backlink campaigns and
+professional delivery.
+</p>
+</div>
+
+<div class="about-box">
+<h3>Our Focus</h3>
+<ul>
+<li>Quality-focused backlinks</li>
+<li>Relevant contextual opportunities</li>
+<li>Clear communication</li>
+<li>Detailed completed-work reports</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+<div class="container">
+
+<div class="section-title">
+<h2>Our <span>Services</span></h2>
+<p>Professional SEO and backlink services.</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="card-icon">🔗</div>
+<h3>PBN Backlinks</h3>
+<p>High-authority PBN backlink campaigns with organized delivery and reporting.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">✍️</div>
+<h3>Guest Posting</h3>
+<p>Contextual guest post links through publishing opportunities.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">📈</div>
+<h3>Mix Backlinks</h3>
+<p>Profile, Web 2.0, directory, article, wiki and social link combinations.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">👤</div>
+<h3>Profile Backlinks</h3>
+<p>Profile link building for backlink diversification.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🌐</div>
+<h3>Web 2.0 Links</h3>
+<p>Web 2.0 properties and supporting links for diversified campaigns.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">📄</div>
+<h3>Article Submission</h3>
+<p>Article-based backlink opportunities in selected packages.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+<div class="container">
+
+<div class="section-title">
+<h2>How It <span>Works</span></h2>
+<p>Three simple steps to get started.</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<span class="tag">STEP 01</span>
+<h3>Choose Package</h3>
+<p>Select a package or contact us for a custom campaign.</p>
+</div>
+
+<div class="card">
+<span class="tag">STEP 02</span>
+<h3>Send Details</h3>
+<p>Send your website URL and campaign requirements.</p>
+</div>
+
+<div class="card">
+<span class="tag">STEP 03</span>
+<h3>Receive Report</h3>
+<p>Receive your backlink work report after completion.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
 
 <section id="pricing">
-
 <div class="container">
 
-<div class="section-head">
-
-<h2>
-Simple <span>Pricing</span>
-</h2>
-
-<p>
-Popular PBN packages with clear pricing.
-</p>
-
+<div class="section-title">
+<h2>Our <span>Pricing</span></h2>
+<p>Choose the right PBN package.</p>
 </div>
 
+<div class="cards">
 
-<div class="grid3">
-
-
-<div class="price">
-
-<h3>
-PBN Starter
-</h3>
-
-<div class="amount">
-$49
-<small>/ package</small>
-</div>
-
+<div class="price-card">
+<h3>PBN Starter</h3>
+<div class="price">$49 <small>/ package</small></div>
 <ul>
-
 <li>60 High DA PBN Backlinks</li>
-
 <li>Basic backlink report</li>
-
 <li>Professional delivery</li>
-
 </ul>
-
-<a class="btn" href="#contact">
-Order Now
-</a>
-
+<a href="#contact" class="btn">Order Now</a>
 </div>
 
-
-<div class="price popular">
-
-<span class="tag">
-MOST POPULAR
-</span>
-
-<h3>
-Professional
-</h3>
-
-<div class="amount">
-$99
-<small>/ package</small>
-</div>
-
+<div class="price-card featured">
+<span class="popular">MOST POPULAR</span>
+<h3>Professional</h3>
+<div class="price">$99 <small>/ package</small></div>
 <ul>
-
 <li>125 High DA PBN Backlinks</li>
-
 <li>Detailed backlink report</li>
-
 <li>Professional delivery</li>
-
 </ul>
-
-<a class="btn" href="#contact">
-Order Now
-</a>
-
+<a href="#contact" class="btn">Order Now</a>
 </div>
 
-
-<div class="price">
-
-<h3>
-Agency
-</h3>
-
-<div class="amount">
-$199
-<small>/ package</small>
-</div>
-
+<div class="price-card">
+<h3>Agency</h3>
+<div class="price">$199 <small>/ package</small></div>
 <ul>
-
 <li>180 High DA PBN Backlinks</li>
-
 <li>Detailed SEO report</li>
-
 <li>Priority support</li>
-
 </ul>
-
-<a class="btn" href="#contact">
-Order Now
-</a>
-
-</div>
-
-
+<a href="#contact" class="btn">Order Now</a>
 </div>
 
 </div>
-
+</div>
 </section>
 
-
-<!-- ================= PACKAGES ================= -->
+<!-- PACKAGES -->
 
 <section id="packages">
-
 <div class="container">
 
-<div class="section-head">
-
-<h2>
-SEO <span>Packages</span>
-</h2>
-
-<p>
-Mix backlink options for different campaign sizes.
-</p>
-
+<div class="section-title">
+<h2>SEO <span>Packages</span></h2>
+<p>Choose your backlink mix package.</p>
 </div>
 
+<div class="cards">
 
-<div class="grid3">
-
-
-<div class="price">
-
-<h3>
-Mix Basic
-</h3>
-
-<div class="amount">
-$70
-</div>
-
+<div class="price-card">
+<h3>Mix Basic</h3>
+<div class="price">$70</div>
 <ul>
-
 <li>Profile Backlinks</li>
-
 <li>Web 2.0 Links</li>
-
 <li>Directory Links</li>
-
 <li>Social Bookmarking</li>
-
 <li>Image Sharing</li>
-
 <li>3–5 Days Delivery</li>
-
 </ul>
-
-<a class="btn" href="#contact">
-Order Now
-</a>
-
+<a href="#contact" class="btn">Order Now</a>
 </div>
 
-
-<div class="price">
-
-<h3>
-Mix Standard
-</h3>
-
-<div class="amount">
-$120
-</div>
-
+<div class="price-card">
+<h3>Mix Standard</h3>
+<div class="price">$120</div>
 <ul>
-
 <li>High DA Profile Links</li>
-
 <li>Article Submission</li>
-
 <li>Web 2.0 Backlinks</li>
-
 <li>Directory Submissions</li>
-
 <li>Wiki Backlinks</li>
-
 <li>5–7 Days Delivery</li>
-
 </ul>
-
-<a class="btn" href="#contact">
-Order Now
-</a>
-
+<a href="#contact" class="btn">Order Now</a>
 </div>
 
-
-<div class="price popular">
-
-<span class="tag">
-BEST VALUE
-</span>
-
-<h3>
-Mix Premium
-</h3>
-
-<div class="amount">
-$150
-</div>
-
+<div class="price-card featured">
+<span class="popular">BEST VALUE</span>
+<h3>Mix Premium</h3>
+<div class="price">$150</div>
 <ul>
-
 <li>High DA Profile Backlinks</li>
-
 <li>Article Submissions</li>
-
 <li>Premium Web 2.0</li>
-
 <li>Directory Submissions</li>
-
 <li>Wiki Backlinks</li>
-
 <li>EDU Backlinks</li>
-
 <li>PDF Sharing</li>
-
 <li>Social Bookmarking</li>
-
 <li>Image Sharing</li>
-
 <li>Full SEO Report</li>
-
 <li>7–10 Days Delivery</li>
-
 </ul>
-
-<a class="btn" href="#contact">
-Order Now
-</a>
-
-</div>
-
-
+<a href="#contact" class="btn">Order Now</a>
 </div>
 
 </div>
-
+</div>
 </section>
 
+<!-- CUSTOM PACKAGE -->
 
-<!-- ================= CTA ================= -->
-
-<section class="cta">
-
+<section>
 <div class="container">
 
-<div class="section-head">
+<div class="contact-card">
+<h2>Need a Custom Package?</h2>
+<p>Tell us your website, required links and budget.</p>
+<a href="https://wa.me/923409843554" class="btn">Request Custom Package</a>
+</div>
 
-<h2>
-Need a <span>Custom Package?</span>
-</h2>
+</div>
+</section>
 
-<p>
-Tell us your website, required links
-and budget. We can discuss a custom campaign.
-</p>
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Contact <span>Rank SEO</span></h2>
+<p>Get in touch with our team.</p>
+</div>
+
+<div class="about-grid">
+
+<div class="contact-card">
+<h3>Get In Touch</h3>
+
+<p>📱 WhatsApp: +92 340 9843554</p>
+<p>✈️ Telegram: @Rankseo275</p>
+<p>📧 Email: masterseoranker@gmail.com</p>
 
 <br>
 
-<a class="btn" href="#contact">
-Request Custom Package
-</a>
+<a class="btn" href="https://wa.me/923409843554">WhatsApp</a>
+<a class="btn btn-outline" href="https://t.me/Rankseo275">Telegram</a>
 
 </div>
 
+<div class="contact-card">
+<h3>Quick Order</h3>
+
+<p>1. Your website URL</p>
+<p>2. Package or service name</p>
+<p>3. Target country / niche</p>
+<p>4. Special requirements</p>
+
+<br>
+
+<a class="btn" href="mailto:masterseoranker@gmail.com">Send Email</a>
 </div>
 
+</div>
+</div>
 </section>
 
-
-<!-- ================= CONTACT ================= -->
-
-<section id="contact">
-
-<div class="container">
-
-<div class="section-head">
-
-<h2>
-Contact <span>Rank SEO</span>
-</h2>
-
-<p>
-Choose any contact method below and
-send your website URL with your requirements.
-</p>
-
-</div>
-
-
-<div class="contact-grid">
-
-
-<div class="contact-box">
-
-<h3>
-Get In Touch
-</h3>
-
-
-<div class="contact-item">
-
-<strong>
-📱 WhatsApp
-</strong>
-
-<a
-href="https://wa.me/923409843554"
-target="_blank">
-
-+92 340 9843554
-
-</a>
-
-</div>
-
-
-<div class="contact-item">
-
-<strong>
-✈️ Telegram
-</strong>
-
-<a
-href="https://t.me/Rankseo275"
-target="_blank">
-
-@Rankseo275
-
-</a>
-
-</div>
-
-
-<div class="contact-item">
-
-<strong>
-📧 Email
-</strong>
-
-<a
-href="mailto:masterseoranker@gmail.com">
-
-masterseoranker@gmail.com
-
-</a>
-
-</div>
-
-
-</div>
-
-
-<div class="contact-box">
-
-<h3>
-Quick Order
-</h3>
-
-<p style="color:#bbb;margin-bottom:15px">
-
-For a faster response, send:
-
-</p>
-
-
-<div class="check">
-<b>1.</b>
-<span>Your website URL</span>
-</div>
-
-<div class="check">
-<b>2.</b>
-<span>Package or service name</span>
-</div>
-
-<div class="check">
-<b>3.</b>
-<span>Target country / niche</span>
-</div>
-
-<div class="check">
-<b>4.</b>
-<span>Any special requirements</span>
-</div>
-
-
-<div class="actions">
-
-<a
-class="btn"
-href="https://wa.me/923409843554?text=Hello%20Rank%20SEO%2C%20I%20want%20to%20order%20an%20SEO%20package."
-target="_blank">
-
-WhatsApp
-
-</a>
-
-
-<a
-class="btn dark"
-href="https://t.me/Rankseo275"
-target="_blank">
-
-Telegram
-
-</a>
-
-
-<a
-class="btn dark"
-href="mailto:masterseoranker@gmail.com">
-
-Email
-
-</a>
-
-</div>
-
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-</main>
-
-
-<!-- ================= FOOTER ================= -->
+<!-- FOOTER -->
 
 <footer>
-
-<div class="container footer-row">
-
-<div>
-
-© <span id="year"></span>
-<b>Rank SEO</b>.
-All Rights Reserved.
-
-</div>
-
-<div>
-
-SEO Backlinks Specialist |
-Guest Post Expert
-
-</div>
-
-</div>
-
+© Rank SEO. All Rights Reserved.
+<br>
+SEO Backlinks Specialist | Guest Post Expert
 </footer>
-
-
-<!-- FLOATING WHATSAPP -->
-
-<a
-class="float-wa"
-href="https://wa.me/923409843554"
-target="_blank">
-
-💬 WhatsApp
-
-</a>
-
-
-<script>
-
-document.getElementById("year").textContent =
-new Date().getFullYear();
-
-</script>
 
 </body>
 </html>
